@@ -1,0 +1,27 @@
+{
+  "name": "ソウジワリ｜全校の清掃場所の割り振り",
+  "short_name": "ソウジワリ",
+  "description": "全校の清掃場所を、学級の人数・教室の階・学年に合わせて自動で割り振ります。場所ごとの必要人数と大変さがかたよらないように組み、前の学期と同じ場所は避けます。担当の先生の割り当て、手での直し、全校の分担表と学級ごとのカードの印刷まで。縦割り班",
+  "id": "/souji-wari/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0891b2",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
